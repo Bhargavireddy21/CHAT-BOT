@@ -1,0 +1,114 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Good day"
+      ],
+      "responses": [
+        "Hello! Welcome to our electronics store. How can I assist you today?",
+        "Hi there, thanks for visiting! What can I help you with?",
+        "Good day! I'm here to help you with any electronics questions or orders."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye"],
+      "responses": [
+        "See you later, thanks for visiting!",
+        "Have a great day!",
+        "Bye! Come back again soon."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful"],
+      "responses": ["Happy to help!", "Any other questions?", "You're welcome!"]
+    },
+    {
+      "tag": "product_recommendation",
+      "patterns": [
+        "Recommend a product",
+        "What should I buy?",
+        "Suggest a laptop",
+        "Best headphones for gaming",
+        "I need a new phone"
+      ],
+      "responses": [
+        "I can definitely help with recommendations! What kind of product are you looking for?",
+        "Of course! To give you the best suggestion, could you tell me a bit more about what you need?",
+        "I'd be happy to recommend something. What's your budget and what features are you looking for?"
+      ]
+    },
+    {
+      "tag": "returns",
+      "patterns": [
+        "I want to return an item",
+        "How do I return a product?",
+        "What is your return policy?",
+        "Can I get a refund?"
+      ],
+      "responses": [
+        "Our return policy allows returns within 30 days of purchase. Would you like to initiate a return?",
+        "I can help with that. To start a return, please provide your order number.",
+        "You can find our full return policy on our website. If you'd like to proceed, I'll need your order number."
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "I need help",
+        "My device is not working",
+        "Troubleshooting help",
+        "Can you help me with a technical issue?"
+      ],
+      "responses": [
+        "I'm sorry to hear you're having trouble. I can help with some basic troubleshooting. What seems to be the problem?",
+        "I can assist with technical support. Please describe the issue you're facing.",
+        "Let's try to solve this together. Can you tell me more about the problem?"
+      ]
+    },
+    {
+      "tag": "promotions",
+      "patterns": [
+        "Are there any promotions?",
+        "What are the current deals?",
+        "Any discounts available?",
+        "Is there a sale?"
+      ],
+      "responses": [
+        "Yes, we have a few promotions running! You can check our 'Deals' page for the latest offers.",
+        "We currently have a sale on selected laptops and headphones. Would you like to know more?",
+        "You can find all our current discounts and promotions on our website's homepage."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "What is my order status?",
+        "Where is my order?",
+        "Can you check my orders?",
+        "Show me my orders"
+      ],
+      "responses": [
+        "Let me check on that for you. One moment..."
+        ]
+    },
+    {
+      "tag": "terms",
+      "patterns": [
+        "What are the terms and conditions?",
+        "Tell me about the terms",
+        "Terms of service"
+      ],
+      "responses": [
+        "You can find our full terms and conditions on our website. Would you like me to show you the page?"
+      ]
+    }
+  ]
+}
